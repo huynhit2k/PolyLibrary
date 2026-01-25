@@ -1,0 +1,62 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-classpath
+'C:/Users/DELL/.m2/repository/com/microsoft/sqlserver/mssql-jdbc/12.10.0.jre11/mssql-jdbc-12.10.0.jre11.jar;C:/Users/DELL/.m2/repository/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar;C:/Users/DELL/.m2/repository/org/netbeans/external/AbsoluteLayout/RELEASE250/AbsoluteLayout-RELEASE250.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+21
+-sourcepath
+'D:/PolyLibrary/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'D:/PolyLibrary/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'PolyLibrary 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'PolyLibrary 1.0-SNAPSHOT API'
+poly.library.controller
+poly.library.dao
+poly.library.dao.impl
+poly.library.entity
+poly.library
+poly.library.ui
+poly.library.ui.manager
+poly.library.util
+C:\Users\DELL\.m2\repository\com\microsoft\sqlserver\mssql-jdbc\12.10.0.jre11\mssql-jdbc-12.10.0.jre11.jar = 1747229261812
+C:\Users\DELL\.m2\repository\org\projectlombok\lombok\1.18.38\lombok-1.18.38.jar = 1747841013042
+C:\Users\DELL\.m2\repository\org\netbeans\external\AbsoluteLayout\RELEASE250\AbsoluteLayout-RELEASE250.jar = 1751532652362
+D:\PolyLibrary\src\main\java = 1751528434704
+D:\PolyLibrary\target\reports\apidocs\allclasses-index.html = 1752052918102
+D:\PolyLibrary\target\reports\apidocs\allpackages-index.html = 1752052918105
+D:\PolyLibrary\target\reports\apidocs\constant-values.html = 1752052917875
+D:\PolyLibrary\target\reports\apidocs\copy.svg = 1752052918168
+D:\PolyLibrary\target\reports\apidocs\element-list = 1752052917811
+D:\PolyLibrary\target\reports\apidocs\help-doc.html = 1752052918163
+D:\PolyLibrary\target\reports\apidocs\index-all.html = 1752052918153
+D:\PolyLibrary\target\reports\apidocs\index.html = 1752052918073
+D:\PolyLibrary\target\reports\apidocs\link.svg = 1752052918169
+D:\PolyLibrary\target\reports\apidocs\member-search-index.js = 1752052918111
+D:\PolyLibrary\target\reports\apidocs\module-search-index.js = 1752052918106
+D:\PolyLibrary\target\reports\apidocs\overview-summary.html = 1752052918158
+D:\PolyLibrary\target\reports\apidocs\overview-tree.html = 1752052918070
+D:\PolyLibrary\target\reports\apidocs\package-search-index.js = 1752052918107
+D:\PolyLibrary\target\reports\apidocs\script.js = 1752052918167
+D:\PolyLibrary\target\reports\apidocs\search-page.js = 1752052918174
+D:\PolyLibrary\target\reports\apidocs\search.html = 1752052918156
+D:\PolyLibrary\target\reports\apidocs\search.js = 1752052918172
+D:\PolyLibrary\target\reports\apidocs\serialized-form.html = 1752052917926
+D:\PolyLibrary\target\reports\apidocs\stylesheet.css = 1752052918165
+D:\PolyLibrary\target\reports\apidocs\tag-search-index.js = 1752052918112
+D:\PolyLibrary\target\reports\apidocs\type-search-index.js = 1752052918108
